@@ -1,0 +1,2 @@
+# hyprshell
+Dotfiles Hyprland-Shell
